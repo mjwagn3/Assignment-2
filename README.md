@@ -1,4 +1,3 @@
-﻿# Assignment-2
 # Eight Queens Genetic Algorithm
 
 ## Overview
