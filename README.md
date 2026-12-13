@@ -101,9 +101,13 @@ This project demonstrates the following Artificial Intelligence concepts:
 - Data Visualization
 - Performance Analysis
 
+## Acknowledgements
+
+The fitness evaluation function contained in `eight_queen_fitness.py` was provided as part of the assignment by Professor Xing Fang for IT 340 at Illinois State University.
+
+The genetic algorithm implementation, including parent selection, crossover, mutation, population evolution, fitness tracking, solution tracing, and visualization, was developed by Michael Wagner.
 ## Author
 
 Michael Wagner
-
 Computer Science Graduate  
 Illinois State University
